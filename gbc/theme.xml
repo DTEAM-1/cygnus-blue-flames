@@ -30,8 +30,5 @@
 		<image name="logo">
 			<path>./logo.png</path>
 		</image>
-		<image name="overlay" extra="true">
-			<path>./controller.png</path>
-		</image>
 	</view>
 </theme>
